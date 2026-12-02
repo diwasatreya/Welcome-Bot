@@ -21,7 +21,7 @@
     "@napi-rs/canvas": "^1.0.3",
     "ascii-table": "0.0.9",
     "better-sqlite3": "^11.10.0",
-    "canvas": "^2.11.2",
+    "canvas": "^3.2.3",
     "canvas-constructor": "^6.0.1",
     "discord.js": "^14.16.3",
     "dotenv": "^16.4.7",
